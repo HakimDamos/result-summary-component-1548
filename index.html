@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./stylesheet.css" />
+
+    <title>Frontend Mentor | Results summary component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution { font-size: 11px; text-align: center; display: none; }
+      .attribution a { color: hsl(228, 45%, 44%); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="report-dashboard">
+        <!-- Left-side -->
+        <article class="result-side">
+          <div class="result-title">
+            <h4>Your Result</h4>
+          </div>
+          <div class="result-circle">
+            <div class="result-circle-wrapper">
+              <span>76</span>
+              <p>of 100</p>
+            </div>
+          </div>
+          <div class="result-content">
+            <h4>Great</h4>
+            <p>
+              You scored higher than 65% of the people who have taken these
+              tests.
+            </p>
+          </div>
+        </article>
+        <!-- Ride-side -->
+        <article class="summary-side">
+          <h2>Summary</h2>
+          <div id="summary-items-container" class="list-metrics"></div>
+          <div class="btn btn-push">
+            <button>Continue</button>
+          </div>
+        </article>
+      </section>
+      <footer>
+        <div class="attribution">
+          Challenge by
+          <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
+            Frontend Mentor
+          </a>
+          . Coded by
+          <a href="#">Your Name Here</a>
+          .
+        </div>
+      </footer>
+    </main>
+    <script src="./result.js"></script>
+  </body>
+</html>
